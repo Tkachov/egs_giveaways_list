@@ -1,7 +1,10 @@
 var giveaways_list = [
 	// 2026
 
-	// next: Knightica
+	// next: Alien: Isolation
+	// next: Mark of the Deep
+
+	{"start": "12.11.2026", "end": "19.11.2026", "item": "02d659f31e1c43a78c43fd9fd9edc089_06bc61a475d64beb8b12a6d74377c5e5"}, // Knightica
 
 	{"start": "05.11.2026", "end": "12.11.2026", "item": "27e33143fc9e4de8bbf76782292933d4_c2dd8a25b569404f9f88950d7691b83e"}, // Flotsam
 	// {"start": "05.11.2026", "end": "12.11.2026", "item": "7e508f543b05465abe3a935960eb70ac_48353a502e72433298f25827e03dbff0"}, // next: Idle Champions of the Forgotten Realms
