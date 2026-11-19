@@ -1,8 +1,11 @@
 var giveaways_list = [
 	// 2026
 
-	// next: Alien: Isolation
-	// next: Mark of the Deep
+	// next: Bread and Fred
+	// next: Firestone Online Idle RPG
+
+	// Alien: Isolation?
+	{"start": "19.11.2026", "end": "26.11.2026", "item": "3d6441ab9d4246208bc97d7babf664b5_382b513378e146d18f86d408a05d160c"}, // Mark of the Deep
 
 	{"start": "12.11.2026", "end": "19.11.2026", "item": "02d659f31e1c43a78c43fd9fd9edc089_06bc61a475d64beb8b12a6d74377c5e5"}, // Knightica
 
