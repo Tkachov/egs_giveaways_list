@@ -1,8 +1,10 @@
 var giveaways_list = [
 	// 2026
 
-	// next: Bread and Fred
-	// next: Firestone Online Idle RPG
+	// next: Strange Antiquities
+
+	// {"start": "26.11.2026", "end": "03.12.2026", "item": "?"}, // Bread and Fred
+	{"start": "26.11.2026", "end": "03.12.2026", "item": "bda8d2133655435982b9118972792328_e0aa26672dcb40c3a137ced30ed1f160"}, // Firestone Online Idle RPG
 
 	// Alien: Isolation?
 	{"start": "19.11.2026", "end": "26.11.2026", "item": "3d6441ab9d4246208bc97d7babf664b5_382b513378e146d18f86d408a05d160c"}, // Mark of the Deep
