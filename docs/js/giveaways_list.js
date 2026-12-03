@@ -1,7 +1,7 @@
 var giveaways_list = [
 	// 2026
 
-	// next: Strange Antiquities
+	{"start": "03.12.2026", "end": "10.12.2026", "item": "ca2e8ee2cacc4b69abd275a50422b010_ce92c428f26f4b68b72e38e87aec4fe8"}, // Strange Antiquities
 
 	// {"start": "26.11.2026", "end": "03.12.2026", "item": "?"}, // Bread and Fred
 	{"start": "26.11.2026", "end": "03.12.2026", "item": "bda8d2133655435982b9118972792328_e0aa26672dcb40c3a137ced30ed1f160"}, // Firestone Online Idle RPG
