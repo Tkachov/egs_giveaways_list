@@ -1,6 +1,11 @@
 var giveaways_list = [
 	// 2026
 
+	{"start": "17.12.2026", "end": "18.12.2026", "item": "e65d8864e0e84d6eb7fe228b2041c15f_b3abfe047ff34a1eacc9d7a68ee93edb"}, // My Time at Sandrock
+	{"start": "17.12.2026", "end": "18.12.2026", "item": "e65d8864e0e84d6eb7fe228b2041c15f_f4b43b1fd8624a2e8fbdbd042336d976"}, // My Time at Sandrock Multiplayer
+
+	// {"start": "10.12.2026", "end": "17.12.2026", "item": "?"}, // Skull and Bones Deluxe Edition
+
 	{"start": "03.12.2026", "end": "10.12.2026", "item": "ca2e8ee2cacc4b69abd275a50422b010_ce92c428f26f4b68b72e38e87aec4fe8"}, // Strange Antiquities
 
 	// {"start": "26.11.2026", "end": "03.12.2026", "item": "?"}, // Bread and Fred
