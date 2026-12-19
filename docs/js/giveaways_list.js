@@ -1,6 +1,8 @@
 var giveaways_list = [
 	// 2026
 
+	{"start": "18.12.2026", "end": "19.12.2026", "item": "7d0ad96b326943a599dde07a9503c54c_aa21450f069142db9b58439cc82ac04f"}, // PlateUp!
+
 	{"start": "17.12.2026", "end": "18.12.2026", "item": "e65d8864e0e84d6eb7fe228b2041c15f_b3abfe047ff34a1eacc9d7a68ee93edb"}, // My Time at Sandrock
 	{"start": "17.12.2026", "end": "18.12.2026", "item": "e65d8864e0e84d6eb7fe228b2041c15f_f4b43b1fd8624a2e8fbdbd042336d976"}, // My Time at Sandrock Multiplayer
 
