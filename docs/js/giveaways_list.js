@@ -1,6 +1,8 @@
 var giveaways_list = [
 	// 2026
 
+	{"start": "22.12.2026", "end": "23.12.2026", "item": "a15b663954c44af489b845146a55c1fb_fc2e2852a9844800901642c359014dd4"}, // Dungeon Clawler
+
 	// {"start": "21.12.2026", "end": "22.12.2026", "item": "?"}, // Demonic Mahjong
 
 	{"start": "20.12.2026", "end": "21.12.2026", "item": "477b1b23b75f4321b4c0e5f33302960e_5a92acac9339426bb291a432d62b9f4c"}, // Graveyard Keeper
