@@ -1,6 +1,8 @@
 var giveaways_list = [
 	// 2026
 
+	{"start": "24.12.2026", "end": "25.12.2026", "item": "a148fb3564f043b7819a4fc1fb3df972_093024e3bbc4468ba2e4a3703fc74f55"}, // Sea of Stars: Sunset Edition
+
 	{"start": "23.12.2026", "end": "24.12.2026", "item": "5e9c3550e9fc4680b72f76ed64c63d7d_fd071ae527df4d478f02b312dad4e10a"}, // Fortune Seller
 
 	{"start": "22.12.2026", "end": "23.12.2026", "item": "a15b663954c44af489b845146a55c1fb_fc2e2852a9844800901642c359014dd4"}, // Dungeon Clawler
