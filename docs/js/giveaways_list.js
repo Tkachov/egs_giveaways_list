@@ -1,6 +1,8 @@
 var giveaways_list = [
 	// 2026
 
+	{"start": "27.12.2026", "end": "28.12.2026", "item": "a5a82a0ca371468cb35a9a47e4747082_cd088294b39146d0aad92776e2000489"}, // Monument Valley 3
+
 	{"start": "26.12.2026", "end": "27.12.2026", "item": "3d959ae706fd45b5ba4d7d0de7cdae4f_cdc44e77f2c343a8bd8274f08103b33c"}, // UNBEATABLE
 
 	{"start": "25.12.2026", "end": "26.12.2026", "item": "7dee3ddeac7d427eb35def472be64d9c_b9f16025674b4a4d93c30d666c3c9c9d"}, // DEATHLOOP
