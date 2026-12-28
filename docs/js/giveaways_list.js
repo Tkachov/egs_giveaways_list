@@ -1,6 +1,8 @@
 var giveaways_list = [
 	// 2026
 
+	{"start": "28.12.2026", "end": "29.12.2026", "item": "df37f065c3f14eadbf011177396e2966_4106b71233fa4b4ba3b04c818fce91d4"}, // Alien: Isolation
+
 	{"start": "27.12.2026", "end": "28.12.2026", "item": "a5a82a0ca371468cb35a9a47e4747082_cd088294b39146d0aad92776e2000489"}, // Monument Valley 3
 
 	{"start": "26.12.2026", "end": "27.12.2026", "item": "3d959ae706fd45b5ba4d7d0de7cdae4f_cdc44e77f2c343a8bd8274f08103b33c"}, // UNBEATABLE
