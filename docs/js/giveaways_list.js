@@ -1,6 +1,8 @@
 var giveaways_list = [
 	// 2026
 
+	{"start": "30.12.2026", "end": "31.12.2026", "item": "5cc2b4fdaa2d4c5eaf54f5350083007c_b146d85d2bff44e59341aa90884013b0"}, // Another Crab's Treasure
+
 	// {"start": "29.12.2026", "end": "30.12.2026", "item": "?"}, // The Survivalists
 
 	{"start": "28.12.2026", "end": "29.12.2026", "item": "df37f065c3f14eadbf011177396e2966_4106b71233fa4b4ba3b04c818fce91d4"}, // Alien: Isolation
